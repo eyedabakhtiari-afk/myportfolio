@@ -14,5 +14,5 @@ A passionate **Front-End & WordPress Developer** and **Computer Engineering Stud
 
 ### 📬 Connect with Me
 - **LinkedIn:** [Ayda Bakhtiari](https://linkedin.com/in/ayda-bakhtiari-245576413)
-- **Instagram:** [@ideal_control](https://instagram.com/aida_bkht)
+- **Instagram:** [@aida_bkht](https://instagram.com/aida_bkht)
 - **Email:** eyedabakhtiari@gmail.com
